@@ -3,6 +3,10 @@ import Page from 'components/Page';
 import { Icon, WhatsAppIcon } from 'components/site/Icon';
 import { LINKS } from 'components/site/links';
 import StructuredData from 'components/StructuredData';
+import PoweredByHoneyCoin from 'components/site/PoweredByHoneyCoin';
+
+/** Pages about features that move money through HoneyCoin. */
+const HONEYCOIN_PAGES = new Set(['payroll', 'supplier-bills', 'treasury', 'cross-border-payments']);
 import { EnvVars } from 'env';
 import type { ProductKey, SitePage } from 'data/site-page';
 
@@ -129,6 +133,7 @@ export default function SitePageTemplate({ page, section, sectionHref }: { page:
                 <ActionLink a={cta.primary} primary />
                 <ActionLink a={cta.secondary} />
               </div>
+              {HONEYCOIN_PAGES.has(page.slug) && <PoweredByHoneyCoin tone="light" />}
             </div>
             {page.related.length > 0 && (
               <div className="cx-plan">

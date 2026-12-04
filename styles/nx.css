@@ -324,3 +324,16 @@ a:hover > .nx-go { transform: translateX(3px); color: #a9c1ff; }
 .nx-trade-arrow { justify-self: center; color: #a9c1ff; font-size: 20px; }
 @media (max-width: 759px) { .nx-trade-arrow { transform: rotate(90deg); } }
 @media (prefers-reduced-motion: reduce) { .nx-marquee-track { animation: none; } .nx-marquee { overflow-x: auto; } }
+
+/* "Powered by HoneyCoin" lockup (components/site/PoweredByHoneyCoin.tsx). */
+.hc-pb { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-size: 12px; line-height: 1; letter-spacing: 0.01em; text-decoration: none !important; transition: border-color 0.2s, background 0.2s; }
+.hc-pb-l { white-space: nowrap; }
+.hc-pb img { height: 16px; width: auto; display: block; }
+.hc-pb-dark { color: var(--nx-ink-3); border: 1px solid var(--nx-line); background: rgba(255, 255, 255, 0.02); }
+.hc-pb-dark:hover { color: var(--nx-ink-2); border-color: var(--nx-line-2); background: rgba(255, 255, 255, 0.05); }
+.hc-pb-light { color: #6b7489; border: 1px solid rgba(11, 13, 20, 0.08); background: #fff; }
+.hc-pb-light:hover { color: #3b4357; border-color: rgba(11, 13, 20, 0.15); }
+.nx-pillar .hc-pb { margin-top: 16px; }
+.nx-money-pb { display: flex; justify-content: center; margin-top: 18px; }
+.nx-foot-brand .hc-pb { justify-self: start; }
+.cx-tpl-side .hc-pb { justify-self: start; }

@@ -1,5 +1,6 @@
 import NextLink from 'next/link';
 import { LINKS } from 'components/site/links';
+import PoweredByHoneyCoin from 'components/site/PoweredByHoneyCoin';
 
 type L = { label: string; href: string; internal?: boolean };
 
@@ -68,6 +69,7 @@ export default function Footer() {
             </NextLink>
             <p>One system to sell, deliver, pay and get paid. Made in Nairobi.</p>
             <a href={LINKS.email}>hello@chains-erp.com</a>
+            <PoweredByHoneyCoin />
           </div>
           {COLUMNS.map((col) => (
             <div key={col.title}>

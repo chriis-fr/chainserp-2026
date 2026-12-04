@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities -- apostrophes in the copy */
 import NextLink from 'next/link';
+import PoweredByHoneyCoin from 'components/site/PoweredByHoneyCoin';
 import { MouseEvent, ReactNode, useEffect, useRef, useState } from 'react';
 import SEO from 'components/SEO';
 import { Icon, IconName, WhatsAppIcon } from 'components/site/Icon';
@@ -177,6 +178,7 @@ export default function Homepage() {
                       </li>
                     ))}
                   </ul>
+                  {p.id === 'pay' && <PoweredByHoneyCoin />}
                 </SpotBox>
               ))}
             </div>
@@ -265,6 +267,9 @@ export default function Homepage() {
             <p className="nx-fine nx-rv" style={{ textAlign: 'center', marginTop: 14 }}>
               <NextLink href="/features/cross-border-payments">How cross-border trade works on Chains</NextLink>
             </p>
+            <div className="nx-money-pb nx-rv">
+              <PoweredByHoneyCoin label="Payouts and settlement powered by" />
+            </div>
           </div>
         </section>
 
