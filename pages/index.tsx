@@ -268,7 +268,7 @@ export default function Homepage() {
               <NextLink href="/features/cross-border-payments">How cross-border trade works on Chains</NextLink>
             </p>
             <div className="nx-money-pb nx-rv">
-              <PoweredByHoneyCoin label="Payouts and settlement powered by" />
+              <PoweredByHoneyCoin />
             </div>
           </div>
         </section>
