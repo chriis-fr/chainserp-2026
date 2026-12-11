@@ -101,9 +101,9 @@ export default function LogisticsConsoleGuide() {
 
       <h2>Your riders' app</h2>
       <p>
-        Drivers use <b>Fleetbase Navigator</b>, free on iOS and Android. We link it to your company when we set you up, so a rider
-        signs in with the details you create for them in <b>Drivers</b> and immediately sees their jobs, the route, and the proof of
-        delivery they need to capture.
+        Drivers use <b>Fleetbase Navigator</b>, free on iOS and Android. A rider scans one QR code to connect the app, signs in
+        with the phone number you saved for them in <b>Drivers</b>, and immediately sees their jobs, the route, and the proof of
+        delivery they need to capture. <NextLink href="/logistics/docs/driver-app">The driver app guide</NextLink> has the steps.
       </p>
 
       <h2>Your keys and your webhook secret</h2>
